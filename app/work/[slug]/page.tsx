@@ -74,16 +74,21 @@ export default async function WorkDetailPage({ params }: WorkPageProps) {
           {study.tagline}
         </p>
 
-        {study.externalUrl ? (
-          <a
-            href={study.externalUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-4 inline-flex items-center gap-2 rounded-xl border border-cyan-600/30 dark:border-cyan-400/30 px-4 py-2 text-xs font-semibold text-cyan-800 dark:text-cyan-300"
-          >
-            View Live Listing
-            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-          </a>
+        {study.externalLinks?.length ? (
+          <div className="mt-5 flex flex-wrap gap-2.5">
+            {study.externalLinks.map((link) => (
+              <a
+                key={link.url}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-cyan-600/30 dark:border-cyan-400/30 bg-cyan-600/10 dark:bg-cyan-400/10 px-4 py-2 text-xs font-semibold text-cyan-800 dark:text-cyan-300 hover:bg-cyan-600/20 dark:hover:bg-cyan-400/20 transition-colors"
+              >
+                {link.label}
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            ))}
+          </div>
         ) : null}
       </header>
 

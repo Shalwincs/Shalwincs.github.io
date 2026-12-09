@@ -39,8 +39,8 @@ export interface CaseStudy {
   tech: string[];
   outcome: string;
   modulesOrHighlights: string[];
-  /** Optional external link (e.g. Play Store listing) */
-  externalUrl?: string;
+  /** Optional external links (e.g. Play Store listings) */
+  externalLinks?: { label: string; url: string }[];
 }
 
 export interface ProfileData {
@@ -368,6 +368,20 @@ export const caseStudies: CaseStudy[] = [
       'Heroscoop & Cavzon published and maintained on Google Play Store',
       'ClickoNem mobile app + web admin panel with real-time Firestore sync',
       'Automated CI/CD build & release pipelines reducing deployment time',
+    ],
+    externalLinks: [
+      {
+        label: 'Heroscoop on Google Play',
+        url: 'https://play.google.com/store/apps/details?id=com.heroscoop.app',
+      },
+      {
+        label: 'Cavzon on Google Play',
+        url: 'https://play.google.com/store/apps/details?id=com.cavzon.app',
+      },
+      {
+        label: 'ClickoNem on Google Play',
+        url: 'https://play.google.com/store/apps/details?id=com.nesasoftware.phoneticslab',
+      },
     ],
   },
 ];
