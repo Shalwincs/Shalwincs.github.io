@@ -39,7 +39,7 @@ export interface CaseStudy {
   tech: string[];
   outcome: string;
   modulesOrHighlights: string[];
-  /** Optional external link (e.g. Play Store listing) — TODO: add public store URLs if available */
+  /** Optional external link (e.g. Play Store listing) */
   externalUrl?: string;
 }
 
@@ -92,7 +92,6 @@ export const profile: ProfileData = {
   githubUrl: 'https://github.com/Shalwincs',
   linkedinUrl: 'https://www.linkedin.com/in/shalwin-cs',
   siteUrl: 'https://shalwincs.github.io',
-  // TODO: Place your phone-redacted resume PDF at /public/resume.pdf
   resumePath: '/resume.pdf',
   bio: "I'm a Flutter developer from Kochi with 3 years of experience building production apps and enterprise systems. I care about clean, maintainable architecture: Clean Architecture, DDD and SOLID are how I think, not just buzzwords. I've architected a 22-module canteen management platform from scratch, built a configurable procurement and approval engine, and shipped apps to the Google Play Store. I'm now growing towards solution architecture, backend (Spring Boot) and AI.",
   availabilityNote: '3 Years Experience · Kochi, Kerala · Open to Architecture & Senior Flutter Roles',
@@ -369,7 +368,6 @@ export const caseStudies: CaseStudy[] = [
       'Heroscoop & Cavzon published and maintained on Google Play Store',
       'ClickoNem mobile app + web admin panel with real-time Firestore sync',
       'Automated CI/CD build & release pipelines reducing deployment time',
-      'TODO: Add public Google Play Store links when ready to share',
     ],
   },
 ];
@@ -378,9 +376,9 @@ export const flutterDemo: FlutterDemoConfig = {
   title: 'Interactive Flutter Web Demo',
   description:
     'A dedicated Flutter Web sandbox demonstrating Clean Architecture + BLoC/Riverpod patterns in live compiled Dart—hosted separately to keep this portfolio’s static SEO and Core Web Vitals pristine.',
-  // TODO: Replace null with your deployed Flutter Web demo URL (e.g. 'https://shalwincs.github.io/flutter-demo')
+  // Optional: Set your deployed Flutter Web demo URL (e.g. 'https://shalwincs.github.io/flutter-demo')
   liveUrl: null,
-  statusLabel: 'TODO — Connect Flutter Web Demo URL in /data/content.ts',
+  statusLabel: 'Flutter Web Sandbox · Coming Soon',
   highlights: [
     'Clean Architecture module isolation in live Dart',
     'Interactive BLoC vs Riverpod state transition visualizer',

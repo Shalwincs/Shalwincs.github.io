@@ -43,7 +43,7 @@ export function FlutterDemoSection() {
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
               ) : (
-                <div className="rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-xs font-mono text-amber-800 dark:text-amber-200">
+                <div className="rounded-xl border border-cyan-600/30 dark:border-cyan-400/30 bg-cyan-600/10 dark:bg-cyan-400/10 px-4 py-3 text-xs font-mono text-cyan-800 dark:text-cyan-200">
                   {flutterDemo.statusLabel}
                 </div>
               )}

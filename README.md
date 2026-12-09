@@ -22,8 +22,6 @@ Build static export into `./out`:
 npm run build
 ```
 
-## TODO Before Sharing Widely
+## Optional Enhancements
 
-- Place your phone-redacted resume PDF at `public/resume.pdf`
-- Optionally set `flutterDemo.liveUrl` in `data/content.ts` once your Flutter Web demo is deployed
-- Optionally add public Play Store links to `externalUrl` on the Published Apps case study in `data/content.ts`
+- Set `flutterDemo.liveUrl` in `data/content.ts` once your Flutter Web demo is deployed
