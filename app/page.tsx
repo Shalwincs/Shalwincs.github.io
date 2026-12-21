@@ -5,6 +5,7 @@ import { ExperienceSection } from '@/components/ExperienceSection';
 import { FlutterDemoSection } from '@/components/FlutterDemoSection';
 import { HeroSection } from '@/components/HeroSection';
 import { Monogram } from '@/components/Monogram';
+import { ProfileAvatar } from '@/components/ProfileAvatar';
 import { Reveal } from '@/components/Reveal';
 import { SkillsSection } from '@/components/SkillsSection';
 import { caseStudies, profile } from '@/data/content';
@@ -53,7 +54,17 @@ export default function HomePage() {
                   {profile.bio}
                 </p>
                 <div className="mt-6 flex items-center gap-4">
-                  <Monogram size="md" className="shrink-0" />
+                  {profile.avatarUrl ? (
+                    <ProfileAvatar
+                      src={profile.avatarUrl}
+                      alt={`${profile.name} — ${profile.title}`}
+                      initials={profile.initials}
+                      size="md"
+                      className="shrink-0"
+                    />
+                  ) : (
+                    <Monogram size="md" className="shrink-0" />
+                  )}
                   <div className="text-xs leading-relaxed text-slate-600 dark:text-slate-400">
                     <p className="font-display text-sm font-semibold text-slate-900 dark:text-slate-100">
                       {profile.name}
