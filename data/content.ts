@@ -54,6 +54,7 @@ export interface ProfileData {
   githubUrl: string;
   linkedinUrl: string;
   siteUrl: string;
+  avatarUrl?: string;
   resumePath: string;
   bio: string;
   availabilityNote: string;
@@ -92,6 +93,7 @@ export const profile: ProfileData = {
   githubUrl: 'https://github.com/Shalwincs',
   linkedinUrl: 'https://www.linkedin.com/in/shalwin-cs',
   siteUrl: 'https://shalwincs.github.io',
+  avatarUrl: '/profile.webp',
   resumePath: '/resume.pdf',
   bio: "I'm a Flutter developer from Kochi with 3 years of experience building production apps and enterprise systems. I care about clean, maintainable architecture: Clean Architecture, DDD and SOLID are how I think, not just buzzwords. I've architected a 22-module canteen management platform from scratch, built a configurable procurement and approval engine, and shipped apps to the Google Play Store. I'm now growing towards solution architecture, backend (Spring Boot) and AI.",
   availabilityNote: '3 Years Experience · Kochi, Kerala · Open to Architecture & Senior Flutter Roles',

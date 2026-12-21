@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 import { profile } from '@/data/content';
 import { MagneticButton } from './MagneticButton';
 import { Monogram } from './Monogram';
+import { ProfileAvatar } from './ProfileAvatar';
 
 export function HeroSection() {
   const reduceMotion = useReducedMotion();
@@ -98,10 +99,20 @@ export function HeroSection() {
           </div>
         </div>
 
-        {/* Monogram & Architectural Focus Card (replaces photo cleanly) */}
+        {/* Profile Portrait / Monogram & Architectural Focus Card */}
         <div className="lg:col-span-4 flex flex-col items-center">
           <div className="relative w-full max-w-xs rounded-3xl glass-card p-6 flex flex-col items-center text-center">
-            <Monogram size="lg" />
+            {profile.avatarUrl ? (
+              <ProfileAvatar
+                src={profile.avatarUrl}
+                alt={`${profile.name} — ${profile.title}`}
+                initials={profile.initials}
+                size="lg"
+                priority
+              />
+            ) : (
+              <Monogram size="lg" />
+            )}
             <p className="mt-4 font-mono text-xs uppercase tracking-widest text-cyan-700 dark:text-cyan-300">
               System Highlights
             </p>

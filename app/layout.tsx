@@ -105,6 +105,7 @@ const personJsonLd = {
   jobTitle: profile.title,
   description: profile.bio,
   url: profile.siteUrl,
+  image: profile.avatarUrl ? `${profile.siteUrl}${profile.avatarUrl}` : undefined,
   email: `mailto:${profile.email}`,
   address: {
     '@type': 'PostalAddress',
